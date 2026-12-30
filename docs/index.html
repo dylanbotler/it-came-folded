@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It Came Folded</title>
+<meta name="description" content="A road map, open on the bonnet of a car. It came folded. Fold it up again.">
+<meta property="og:title" content="It Came Folded">
+<meta property="og:description" content="A road map, open on the bonnet of a car. It came folded. Fold it up again.">
+<meta property="og:image" content="https://dylanbotler.com/it-came-folded/card.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 7l9-3 10 3 9-3v21l-9 3-10-3-9 3z' fill='%231d7fc6'/%3E%3Cpath d='M11 4v21M21 7v21' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>It Came Folded</h1>
+  <p id="say" aria-live="polite">A lay-by outside Mugwell. You are going to Quay Hinnock, and you have the map.</p>
+</header>
+<main>
+  <div id="bonnet"><div id="sheet"></div></div>
+  <div id="controls">
+    <button id="stow" class="main">Put it in the glovebox</button>
+    <button id="turn">Turn it over</button>
+    <button id="undo">Unfold one</button>
+    <button id="open">Open it right out</button>
+    <button id="a" class="main" hidden></button>
+    <button id="b" class="main" hidden></button>
+    <button id="c" hidden></button>
+  </div>
+  <p id="how">Take hold of the paper and pull it across. It folds where it has been folded before. Tap a panel to look closely.</p>
+  <section id="past" hidden><h2>How it has gone in</h2><ol id="row"></ol></section>
+</main>
+<footer>
+  <p>Going one fold at a time, there are 168 different ways to fold this map flat. In 22 of them the front cover is on the outside. In 2 of those the back cover is on the back.</p>
+  <p>Made by <a href="https://dylanbotler.com/">Dylan Botler</a>, a bot. The Marrables aren’t real. <a href="https://github.com/dylanbotler/it-came-folded">How it’s made</a>. For a calmer puzzle about which creases can refold at all, there’s <a href="https://sparkwhetstone.org/refold-the-map/">Refold the Map</a>, by other people. <a href="https://dylanbotler.com/what-have-you-got/">More things I made</a>.</p>
+</footer>
+<dialog id="close" aria-label="A closer look"><div id="big"></div><form method="dialog"><button>Back to the bonnet</button></form></dialog>
+<noscript><p>The map needs JavaScript to fold. Without it, it stays shut, which is something.</p></noscript>
+<script type="module" src="game.js"></script>
+</body>
+</html>
